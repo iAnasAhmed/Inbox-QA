@@ -1,0 +1,63 @@
+{
+  "windowDays": 7,
+  "conversationLinks": {
+    "demo-store": {
+      "instagram-partial-answer": {
+        "orderReference": "SYN-1042",
+        "customerKey": "customer-demo-1",
+        "orderCoverage": "complete",
+        "customerHistoryCoverage": "complete"
+      },
+      "messenger-bot-only": {
+        "customerKey": "customer-demo-2",
+        "orderCoverage": "complete",
+        "customerHistoryCoverage": "complete"
+      }
+    },
+    "demo-store-two": {
+      "instagram-partial-answer": {
+        "orderReference": "SYN-1042",
+        "customerKey": "customer-demo-1",
+        "orderCoverage": "complete",
+        "customerHistoryCoverage": "complete"
+      }
+    }
+  },
+  "orders": [
+    {
+      "workspaceId": "demo-store",
+      "reference": "SYN-1001",
+      "customerKey": "customer-demo-1",
+      "placedAt": "2026-11-21T08:10:00Z",
+      "events": []
+    },
+    {
+      "workspaceId": "demo-store",
+      "reference": "SYN-1042",
+      "customerKey": "customer-demo-1",
+      "placedAt": "2026-12-07T08:17:00Z",
+      "events": [
+        {
+          "at": "2026-12-07T08:52:00Z",
+          "state": "refused"
+        },
+        {
+          "at": "2026-12-08T09:00:00Z",
+          "state": "refunded"
+        }
+      ]
+    },
+    {
+      "workspaceId": "demo-store-two",
+      "reference": "SYN-1042",
+      "customerKey": "customer-demo-1",
+      "placedAt": "2026-12-07T08:20:00Z",
+      "events": [
+        {
+          "at": "2026-12-07T08:50:00Z",
+          "state": "delivered"
+        }
+      ]
+    }
+  ]
+}

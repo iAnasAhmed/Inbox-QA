@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "workspace": { "id": "demo-store", "locale": "ar-EG", "timezone": "Africa/Cairo" },
+  "observedAt": "2026-12-07T09:00:00Z",
+  "humanReplySlaSeconds": 900,
+  "policySnapshots": [
+    {
+      "id": "catalog-2026-12-07",
+      "validFrom": "2026-12-07T00:00:00Z",
+      "validUntil": "2026-12-08T00:00:00Z",
+      "facts": [
+        { "product": "Pinky Winky", "inStock": true },
+        { "product": "Caramel", "inStock": true }
+      ]
+    }
+  ],
+  "conversations": [
+    {
+      "id": "instagram-partial-answer",
+      "channel": "instagram",
+      "language": "ar-EG",
+      "topic": "availability-and-shipping",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "messages": [
+        { "id": "ig-1", "actor": "customer", "at": "2026-12-07T08:00:00Z", "text": "الـ Pinky Winky والـ Caramel موجودين؟ والشحن للتجمع بكام؟" },
+        { "id": "ig-2", "actor": "bot", "at": "2026-12-07T08:01:00Z", "text": "أهلاً بيكي!" },
+        { "id": "ig-3", "actor": "customer", "at": "2026-12-07T08:08:00Z", "text": "ممكن أعرف سعر الشحن؟" },
+        { "id": "ig-4", "actor": "human", "at": "2026-12-07T08:14:00Z", "text": "أيوه، الاتنين موجودين." }
+      ],
+      "openingMessageId": "ig-1",
+      "review": {
+        "scorer": "synthetic-replay-v1",
+        "findings": [
+          { "dimension": "answered_ask", "status": "partial", "messageIds": ["ig-1", "ig-3", "ig-4"], "policyIds": [], "reason": "الرد أكد التوفر، وساب سؤال تكلفة الشحن من غير إجابة." },
+          { "dimension": "correctness", "status": "pass", "messageIds": ["ig-4"], "policyIds": ["catalog-2026-12-07"], "reason": "الكتالوج أكد توفر المنتجين وقت المحادثة." },
+          { "dimension": "next_step", "status": "partial", "messageIds": ["ig-3", "ig-4"], "policyIds": [], "reason": "الرد ما وضّحش إزاي العميلة هتعرف تكلفة الشحن." },
+          { "dimension": "tone", "status": "pass", "messageIds": ["ig-4"], "policyIds": [], "reason": "الرد مباشر ومناسب للسؤال." }
+        ]
+      }
+    },
+    {
+      "id": "whatsapp-outbound-coverage-gap",
+      "channel": "whatsapp",
+      "language": "ar-EG",
+      "topic": "delivery",
+      "openingCoverage": "complete",
+      "outboundCoverage": "partial",
+      "messages": [
+        { "id": "wa-1", "actor": "customer", "at": "2026-12-07T08:20:00Z", "text": "ينفع الطلب يوصل بكرة؟" },
+        { "id": "wa-2", "actor": "unknown_business", "at": "2026-12-07T08:21:00Z", "text": "هنراجع مع شركة الشحن." }
+      ],
+      "openingMessageId": "wa-1"
+    },
+    {
+      "id": "messenger-bot-only",
+      "channel": "messenger",
+      "language": "ar-EG",
+      "topic": "payment",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "messages": [
+        { "id": "ms-1", "actor": "customer", "at": "2026-12-07T08:25:00Z", "text": "في دفع عند الاستلام؟" },
+        { "id": "ms-2", "actor": "bot", "at": "2026-12-07T08:25:20Z", "text": "استلمنا رسالتك." }
+      ],
+      "openingMessageId": "ms-1"
+    }
+  ]
+}

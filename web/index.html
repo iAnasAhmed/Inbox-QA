@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مراجعة المحادثات</title><link rel="icon" href="data:,">
+<style>
+:root{font:16px/1.65 system-ui,sans-serif;color:#142a28;background:#f3f5f2}
+*{box-sizing:border-box}body{max-width:1140px;margin:auto;padding:clamp(16px,4vw,48px)}
+header{border-bottom:1px solid #cbd8d1;padding-block-end:16px;margin-block-end:20px}
+h1,h2,h3,p{margin-block:0 .5rem}small{color:#4d605b}
+#metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-block-end:20px}
+.metric,aside,article{background:white;border:1px solid #d5dfda;border-radius:14px;padding:16px}
+.metric strong{display:block;font-size:1.4rem}
+.layout{display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,2fr);gap:16px;align-items:start}
+button,select,textarea{font:inherit;color:inherit;border:1px solid #789288;border-radius:8px;padding:8px;background:white}
+button{cursor:pointer}button[aria-current=true],form button{background:#184c3f;color:white}
+#queue button[aria-current=true] small{color:#e0eee9} #queue button{display:block;width:100%;margin-block:8px;text-align:start}
+label{display:block;margin-block:8px}textarea{width:100%}
+.turn{padding:10px 12px;background:#edf5ee;border-radius:8px;margin-block:8px;overflow-wrap:anywhere}
+.turn[data-actor=customer]{background:#edf1f7}.finding{border-block-start:1px solid #d5dfda;padding-block:12px}
+:target{outline:2px solid #17674c}a{color:#185944}
+@media(max-width:650px){.layout{grid-template-columns:1fr}}
+</style>
+<header><small>متجر تجريبي · بيانات مصطنعة · تقييم مُسجّل مسبقًا</small><h1>مراجعة المحادثات</h1></header>
+<section id="metrics" aria-label="ملخص المحادثات"></section>
+<main class="layout">
+<aside><h2>قائمة المحادثات</h2>
+<label>القناة <select id="channel"><option value="">كل القنوات</option><option value="instagram">إنستغرام</option><option value="whatsapp">واتساب</option><option value="messenger">ماسنجر</option></select></label>
+<label><input type="checkbox" id="review"> تحتاج مراجعة</label>
+<div id="queue"></div></aside>
+<article id="detail" aria-label="تفاصيل المحادثة"></article>
+</main>
+<p id="notice" role="status"></p>
+<script type="module">
+const $ = id => document.getElementById(id);
+const channels = {instagram:'إنستغرام',whatsapp:'واتساب',messenger:'ماسنجر'};
+const topics = {'availability-and-shipping':'التوفر والشحن',delivery:'التوصيل',payment:'الدفع'};
+const orderStates = {unknown:'الربط غير معروف',no_match:'لا يوجد طلب مطابق',ambiguous:'أكثر من طلب مطابق',
+  placed:'تم تسجيل الطلب',delivered:'تم التسليم',cancelled:'أُلغي الطلب',refunded:'تم رد المبلغ',refused:'رُفض عند الاستلام'};
+const historyStates = {unknown:'سجل العميل غير معروف',first:'لا توجد طلبات سابقة في السجل',repeat:'عميل لديه طلبات سابقة'};
+const actors = {customer:'العميل',human:'موظف',bot:'رد آلي',unknown_business:'مرسل غير معروف'};
+const dimensions = {answered_ask:'الإجابة عن السؤال',correctness:'صحة المعلومات',next_step:'الخطوة التالية',tone:'أسلوب الرد'};
+const statuses = {pass:'مستوفى',partial:'جزئي',fail:'غير مستوفى',unknown:'غير معروف',not_applicable:'لا ينطبق'};
+const num = new Intl.NumberFormat('ar-EG', {maximumFractionDigits:1});
+const minutes = seconds => num.format(seconds / 60) + ' د';
+const timingLabel = timing => timing.state === 'answered' ? 'أول رد بشري بعد ' + minutes(timing.seconds)
+  : timing.state === 'unanswered' ? 'ينتظر ردًا بشريًا منذ ' + minutes(timing.seconds) : 'زمن الرد غير معروف · تغطية جزئية';
+const element = (tag, content, parent) => {
+  const node = document.createElement(tag);
+  node.textContent = content;
+  parent?.append(node);
+  return node;
+};
+async function load() {
+  const response = await fetch('/api/demo');
+  if (!response.ok) throw Error('load failed');
+  return response.json();
+}
+let data;
+let selected;
+function needsReview(thread) {
+  return thread.reviewRequired || (thread.review?.findings ?? []).some(finding => {
+    const override = data.overrides.find(item => item.thread === thread.id && item.dimension === finding.dimension);
+    return ['partial','fail','unknown'].includes(override?.status ?? finding.status);
+  });
+}
+function renderMetrics() {
+  const threads = data.conversations;
+  const known = threads.filter(thread => thread.timing.state !== 'unknown');
+  const times = known.filter(thread => thread.timing.state === 'answered').map(thread => thread.timing.seconds).sort((a,b) => a-b);
+  const middle = Math.floor(times.length / 2);
+  const summary = [
+    ['المحادثات الواردة', num.format(threads.length)],
+    ['تغطية قياس الرد', num.format(known.length) + ' / ' + num.format(threads.length)],
+    ['بلا رد بشري', num.format(known.length - times.length) + ' / ' + num.format(known.length)],
+    ['وسيط الرد / المئين ٩٠', times.length ? minutes((times[middle] + times[Math.floor((times.length - 1) / 2)]) / 2) + ' / ' + minutes(times[Math.ceil(times.length * .9) - 1]) : 'غير متاح']
+  ];
+  $('metrics').replaceChildren();
+  for (const [label, value] of summary) {
+    const tile = element('div', '', $('metrics'));
+    tile.className = 'metric';
+    element('small', label, tile);
+    element('strong', value, tile);
+  }
+}
+function render() {
+  const visible = data.conversations.filter(thread =>
+    (!$('channel').value || thread.channel === $('channel').value) && (!$('review').checked || needsReview(thread)));
+  const thread = visible.find(item => item.id === selected) ?? visible[0];
+  selected = thread?.id;
+  $('queue').replaceChildren();
+  for (const item of visible) {
+    const button = element('button', channels[item.channel] + ' · ' + topics[item.topic], $('queue'));
+    button.setAttribute('aria-current', String(item.id === selected));
+    button.append(document.createElement('br'), element('small', timingLabel(item.timing)));
+    button.addEventListener('click', () => { selected = item.id; render(); $('detail-title').focus(); });
+  }
+  const detail = $('detail');
+  detail.replaceChildren();
+  if (!thread) { element('p', 'لا توجد محادثات مطابقة.', detail); return; }
+  const heading = element('h2', topics[thread.topic], detail);
+  heading.id = 'detail-title';
+  heading.tabIndex = -1;
+  element('p', channels[thread.channel] + ' · ' + timingLabel(thread.timing), detail);
+  if (thread.orderContext) {
+    const {state, customerHistory, reference} = thread.orderContext;
+    const outcome = element('p', orderStates[state] + ' · ' + historyStates[customerHistory], detail);
+    if (reference) {
+      outcome.append(' · ');
+      element('bdi', reference, outcome);
+    }
+  }
+  const clock = new Intl.DateTimeFormat('ar-EG', {dateStyle:'short',timeStyle:'short',timeZone:data.workspace.timezone});
+  for (const message of [...thread.messages].sort((a,b) => Date.parse(a.at) - Date.parse(b.at) || a.id.localeCompare(b.id))) {
+    const turn = element('div', '', detail);
+    turn.className = 'turn';
+    turn.id = message.id;
+    turn.dataset.actor = message.actor;
+    element('small', actors[message.actor] + ' · ' + clock.format(new Date(message.at)), turn);
+    element('p', message.text, turn).dir = 'auto';
+  }
+  element('h3', 'تقييم الرد', detail);
+  if (thread.reviewRequired) element('p', 'تحتاج مراجعة يدوية بسبب وجود مشكلة في أدلة التقييم.', detail);
+  else if (!thread.review) element('p', 'لم تُراجع بعد.', detail);
+  for (const finding of thread.review?.findings ?? []) {
+    const panel = element('section', '', detail);
+    panel.className = 'finding';
+    element('h3', dimensions[finding.dimension] + ' · ' + statuses[finding.status], panel);
+    element('p', finding.reason, panel);
+    for (const [index, messageId] of finding.messageIds.entries()) {
+      const link = element('a', 'الرسالة ' + num.format(thread.messages.findIndex(message => message.id === messageId) + 1), panel);
+      link.href = '#' + messageId;
+      if (index < finding.messageIds.length - 1) panel.append(' · ');
+    }
+    for (const id of finding.policyIds) {
+      const snapshot = data.policySnapshots.find(item => item.id === id);
+      element('p', 'الكتالوج · ' + clock.format(new Date(snapshot.validFrom)) + ' · ' +
+        snapshot.facts.map(fact => fact.product + (fact.inStock ? ' متوفر' : ' غير متوفر')).join('، '), panel).dir = 'auto';
+    }
+    const saved = data.overrides.find(item => item.thread === thread.id && item.dimension === finding.dimension);
+    if (saved) element('p', 'تعديل المراجع · ' + statuses[saved.status] + ' · ' + saved.reason, panel);
+    const form = element('form', '', panel);
+    const status = element('select', '', element('label', 'تعديل النتيجة ', form));
+    for (const [value, label] of Object.entries(statuses)) element('option', label, status).value = value;
+    status.value = saved?.status ?? finding.status;
+    const reason = element('textarea', '', element('label', 'سبب التعديل', form));
+    reason.required = true;
+    reason.maxLength = 500;
+    reason.value = saved?.reason ?? '';
+    reason.dir = 'auto';
+    const save = element('button', 'حفظ التعديل', form);
+    const feedback = element('p', '', form);
+    feedback.setAttribute('role', 'status');
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      save.disabled = true;
+      try {
+        const response = await fetch('/api/override', {method:'POST',headers:{'Content-Type':'application/json'},
+          body:JSON.stringify({thread:thread.id,dimension:finding.dimension,status:status.value,reason:reason.value})});
+        if (!response.ok) throw Error('save failed');
+        data = await load();
+        render();
+        $('notice').textContent = 'تم حفظ التعديل.';
+        $('detail-title')?.focus();
+      } catch {
+        feedback.textContent = 'تعذر حفظ التعديل. تحقق من السبب وحاول مرة أخرى.';
+        save.disabled = false;
+      }
+    });
+  }
+}
+try {
+  data = await load();
+  $('channel').addEventListener('change', render);
+  $('review').addEventListener('change', render);
+  renderMetrics();
+  render();
+} catch {
+  $('notice').textContent = 'تعذر تحميل المحادثات التجريبية.';
+}
+</script>
+</html>

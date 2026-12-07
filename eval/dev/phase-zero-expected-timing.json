@@ -1,0 +1,142 @@
+{
+  "instagram-partial-answer": {
+    "state": "answered",
+    "seconds": 840,
+    "sla": "met"
+  },
+  "whatsapp-outbound-coverage-gap": {
+    "state": "unknown"
+  },
+  "messenger-bot-only": {
+    "state": "unanswered",
+    "seconds": 2100,
+    "sla": "missed"
+  },
+  "dev-04": {
+    "state": "answered",
+    "seconds": 60,
+    "sla": "met"
+  },
+  "dev-05": {
+    "state": "answered",
+    "seconds": 900,
+    "sla": "met"
+  },
+  "dev-06": {
+    "state": "answered",
+    "seconds": 901,
+    "sla": "missed"
+  },
+  "dev-07": {
+    "state": "answered",
+    "seconds": 300,
+    "sla": "met"
+  },
+  "dev-08": {
+    "state": "answered",
+    "seconds": 0,
+    "sla": "met"
+  },
+  "dev-09": {
+    "state": "answered",
+    "seconds": 720,
+    "sla": "met"
+  },
+  "dev-10": {
+    "state": "unanswered",
+    "seconds": 1800,
+    "sla": "missed"
+  },
+  "dev-11": {
+    "state": "unanswered",
+    "seconds": 600,
+    "sla": "pending"
+  },
+  "dev-12": {
+    "state": "unanswered",
+    "seconds": 1800,
+    "sla": "missed"
+  },
+  "dev-13": {
+    "state": "unknown"
+  },
+  "dev-14": {
+    "state": "unknown"
+  },
+  "dev-15": {
+    "state": "unknown"
+  },
+  "dev-16": {
+    "state": "answered",
+    "seconds": 120,
+    "sla": "met"
+  },
+  "dev-17": {
+    "state": "answered",
+    "seconds": 960,
+    "sla": "missed"
+  },
+  "dev-18": {
+    "state": "answered",
+    "seconds": 360,
+    "sla": "met"
+  },
+  "dev-19": {
+    "state": "unknown"
+  },
+  "dev-20": {
+    "state": "answered",
+    "seconds": 420,
+    "sla": "met"
+  },
+  "dev-21": {
+    "state": "answered",
+    "seconds": 1200,
+    "sla": "missed"
+  },
+  "dev-22": {
+    "state": "answered",
+    "seconds": 480,
+    "sla": "met"
+  },
+  "dev-23": {
+    "state": "answered",
+    "seconds": 180,
+    "sla": "met"
+  },
+  "dev-24": {
+    "state": "answered",
+    "seconds": 840,
+    "sla": "met"
+  },
+  "dev-25": {
+    "state": "answered",
+    "seconds": 240,
+    "sla": "met"
+  },
+  "dev-26": {
+    "state": "answered",
+    "seconds": 960,
+    "sla": "missed"
+  },
+  "dev-27": {
+    "state": "unanswered",
+    "seconds": 900,
+    "sla": "pending"
+  },
+  "dev-28": {
+    "state": "answered",
+    "seconds": 660,
+    "sla": "met"
+  },
+  "dev-29": {
+    "state": "answered",
+    "seconds": 540,
+    "sla": "met"
+  },
+  "dev-30": {
+    "state": "answered",
+    "seconds": 1020,
+    "sla": "missed"
+  }
+}

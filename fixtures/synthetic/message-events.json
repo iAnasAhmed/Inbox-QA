@@ -1,0 +1,609 @@
+{
+  "demo-store": {
+    "instagram-partial-answer": [
+      {
+        "type": "message.upsert",
+        "messageId": "ig-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:00:00Z",
+        "text": "الـ Pinky Winky والـ Caramel موجودين؟ والشحن للتجمع بكام؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "ig-2",
+        "revision": 1,
+        "actor": "bot",
+        "at": "2026-12-07T08:01:00Z",
+        "text": "أهلاً بيكي!"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "ig-3",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:08:00Z",
+        "text": "ممكن أعرف سعر الشحن؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "ig-4",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:14:00Z",
+        "text": "أيوه، الاتنين موجودين."
+      }
+    ],
+    "whatsapp-outbound-coverage-gap": [
+      {
+        "type": "message.upsert",
+        "messageId": "wa-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:20:00Z",
+        "text": "ينفع الطلب يوصل بكرة؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "wa-2",
+        "revision": 1,
+        "actor": "unknown_business",
+        "at": "2026-12-07T08:21:00Z",
+        "text": "هنراجع مع شركة الشحن."
+      }
+    ],
+    "messenger-bot-only": [
+      {
+        "type": "message.upsert",
+        "messageId": "ms-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:25:00Z",
+        "text": "في دفع عند الاستلام؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "ms-2",
+        "revision": 1,
+        "actor": "bot",
+        "at": "2026-12-07T08:25:20Z",
+        "text": "استلمنا رسالتك."
+      }
+    ],
+    "dev-04": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-04-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "الشنطة دي موجودة بالأسود؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-04-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:31:00+00:00",
+        "text": "أيوه، الأسود متوفر."
+      }
+    ],
+    "dev-05": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-05-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "بكم التوصيل لجدة؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-05-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:45:00+00:00",
+        "text": "التوصيل لجدة متاح، وبنأكد التكلفة بعد تحديد الحي."
+      }
+    ],
+    "dev-06": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-06-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "أبغي أبدّل المقاس، كيف الطريقة؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-06-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:45:01+00:00",
+        "text": "ارسلي رقم الطلب عشان نراجع طلب التبديل."
+      }
+    ],
+    "dev-07": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-07-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "3ayza el pink, fe size 38?"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-07-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:35:00+00:00",
+        "text": "أيوه، مقاس ٣٨ موجود."
+      }
+    ],
+    "dev-08": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-08-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "Can I pay cash on delivery?"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-08-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "Yes, cash on delivery is available."
+      }
+    ],
+    "dev-09": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-09-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "في size 40 وهل فيه delivery لبكرة؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-09-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:42:00+00:00",
+        "text": "مقاس ٤٠ موجود."
+      }
+    ],
+    "dev-10": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-10-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "العرض لسه شغال؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-10-2",
+        "revision": 1,
+        "actor": "bot",
+        "at": "2026-12-07T08:30:20+00:00",
+        "text": "استلمنا رسالتك."
+      }
+    ],
+    "dev-11": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-11-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:50:00+00:00",
+        "text": "متى يوصل الطلب للرياض؟"
+      }
+    ],
+    "dev-12": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-12-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "فيه استلام من المحل؟"
+      }
+    ],
+    "dev-13": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-13-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "el delivery 3ala el maadi kam?"
+      }
+    ],
+    "dev-14": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-14-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "Is the refund processed?"
+      }
+    ],
+    "dev-15": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-15-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "ممكن update على الشحنة؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-15-2",
+        "revision": 1,
+        "actor": "unknown_business",
+        "at": "2026-12-07T08:30:30+00:00",
+        "text": "هنراجع الطلب."
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-15-3",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:34:00+00:00",
+        "text": "هنتابع الشحنة."
+      }
+    ],
+    "dev-16": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-16-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "أبي لون ثاني، شنو الموجود؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-16-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:32:00+00:00",
+        "text": "متوفر أسود وأبيض."
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-16-3",
+        "revision": 1,
+        "actor": "unknown_business",
+        "at": "2026-12-07T08:33:00+00:00",
+        "text": "تم."
+      }
+    ],
+    "dev-17": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-17-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "التوصيل لإسكندرية بكام؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-17-2",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:40:00+00:00",
+        "text": "ممكن الرد؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-17-3",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:46:00+00:00",
+        "text": "هنأكد التكلفة حسب المنطقة."
+      }
+    ],
+    "dev-18": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-18-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:36:00+00:00",
+        "text": "الضمان يعتمد على المنتج. وش اسم الموديل؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-18-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "هل فيه ضمان؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-18-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:36:00+00:00",
+        "text": "الضمان يعتمد على المنتج. وش اسم الموديل؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-18-2",
+        "revision": 2,
+        "actor": "human",
+        "at": "2026-12-07T08:36:00+00:00",
+        "text": "الضمان يعتمد على المنتج. وش اسم الموديل؟"
+      },
+      {
+        "type": "message.delete",
+        "messageId": "dev-18-removed",
+        "revision": 2
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-18-removed",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:36:00+00:00",
+        "text": "الضمان يعتمد على المنتج. وش اسم الموديل؟"
+      }
+    ],
+    "dev-19": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-19-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "تبيعون القطعتين مع بعض؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-19-2",
+        "revision": 1,
+        "actor": "unknown_business",
+        "at": "2026-12-07T08:30:30+00:00",
+        "text": "هنراجع الطلب."
+      }
+    ],
+    "dev-20": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-20-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "momken a8ayar el size?"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-20-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:37:00+00:00",
+        "text": "ابعتلنا رقم الطلب عشان نساعدك."
+      }
+    ],
+    "dev-21": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-21-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "Does the price include shipping?"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-21-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:50:00+00:00",
+        "text": "Shipping is calculated separately."
+      }
+    ],
+    "dev-22": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-22-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "ممكن الـ caramel مع gift wrap؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-22-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:38:00+00:00",
+        "text": "التغليف متوفر. أرسلي اسم المنتج لتأكيد توفره."
+      }
+    ],
+    "dev-23": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-23-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "زين، وين أرسل رقم الطلب؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-23-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:33:00+00:00",
+        "text": "دزه هني بالمحادثة."
+      }
+    ],
+    "dev-24": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-24-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "ممكن ألغي الطلب قبل ما يتشحن؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-24-2",
+        "revision": 1,
+        "actor": "bot",
+        "at": "2026-12-07T08:31:00+00:00",
+        "text": "استلمنا رسالتك."
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-24-3",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:44:00+00:00",
+        "text": "ممكن تبعت رقم الطلب؟"
+      }
+    ],
+    "dev-25": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-25-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "وصلني لون غير اللي طلبته."
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-25-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:34:00+00:00",
+        "text": "أرسل رقم الطلب عشان نراجع الشحنة."
+      }
+    ],
+    "dev-26": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-26-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "عندكم توصيل للعين؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-26-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:46:00+00:00",
+        "text": "نعم، نوصل للعين."
+      }
+    ],
+    "dev-27": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-27-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:45:00+00:00",
+        "text": "fe stock wala khalaset?"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-27-2",
+        "revision": 1,
+        "actor": "bot",
+        "at": "2026-12-07T08:45:20+00:00",
+        "text": "استلمنا رسالتك."
+      }
+    ],
+    "dev-28": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-28-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "Can I collect this today?"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-28-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:41:00+00:00",
+        "text": "Yes, collection is available this afternoon."
+      }
+    ],
+    "dev-29": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-29-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "الـ order اتأكد؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-29-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:39:00+00:00",
+        "text": "رقم الطلب لو سمحت عشان نراجع التأكيد."
+      }
+    ],
+    "dev-30": [
+      {
+        "type": "message.upsert",
+        "messageId": "dev-30-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:30:00+00:00",
+        "text": "يعطيكم العافية، تقدرون توصلونه اليوم؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "dev-30-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:47:00+00:00",
+        "text": "نقدر نأكد بعد ما نراجع وقت التوصيل."
+      }
+    ]
+  },
+  "demo-store-two": {
+    "instagram-partial-answer": [
+      {
+        "type": "message.upsert",
+        "messageId": "ig-1",
+        "revision": 1,
+        "actor": "customer",
+        "at": "2026-12-07T08:01:00Z",
+        "text": "الطلب يوصل إمتى؟"
+      },
+      {
+        "type": "message.upsert",
+        "messageId": "ig-2",
+        "revision": 1,
+        "actor": "human",
+        "at": "2026-12-07T08:05:00Z",
+        "text": "المندوب في الطريق."
+      }
+    ]
+  }
+}

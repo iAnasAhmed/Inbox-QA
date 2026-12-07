@@ -1,0 +1,625 @@
+{
+  "conversations": [
+    {
+      "id": "dev-04",
+      "channel": "instagram",
+      "language": "ar-EG",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-04-1",
+      "messages": [
+        {
+          "id": "dev-04-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "الشنطة دي موجودة بالأسود؟"
+        },
+        {
+          "id": "dev-04-2",
+          "actor": "human",
+          "at": "2026-12-07T08:31:00+00:00",
+          "text": "أيوه، الأسود متوفر."
+        }
+      ]
+    },
+    {
+      "id": "dev-05",
+      "channel": "whatsapp",
+      "language": "ar-SA",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-05-1",
+      "messages": [
+        {
+          "id": "dev-05-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "بكم التوصيل لجدة؟"
+        },
+        {
+          "id": "dev-05-2",
+          "actor": "human",
+          "at": "2026-12-07T08:45:00+00:00",
+          "text": "التوصيل لجدة متاح، وبنأكد التكلفة بعد تحديد الحي."
+        }
+      ]
+    },
+    {
+      "id": "dev-06",
+      "channel": "messenger",
+      "language": "ar-AE",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-06-1",
+      "messages": [
+        {
+          "id": "dev-06-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "أبغي أبدّل المقاس، كيف الطريقة؟"
+        },
+        {
+          "id": "dev-06-2",
+          "actor": "human",
+          "at": "2026-12-07T08:45:01+00:00",
+          "text": "ارسلي رقم الطلب عشان نراجع طلب التبديل."
+        }
+      ]
+    },
+    {
+      "id": "dev-07",
+      "channel": "instagram",
+      "language": "franco-EG",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-07-1",
+      "messages": [
+        {
+          "id": "dev-07-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "3ayza el pink, fe size 38?"
+        },
+        {
+          "id": "dev-07-2",
+          "actor": "human",
+          "at": "2026-12-07T08:35:00+00:00",
+          "text": "أيوه، مقاس ٣٨ موجود."
+        }
+      ]
+    },
+    {
+      "id": "dev-08",
+      "channel": "whatsapp",
+      "language": "en",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-08-1",
+      "messages": [
+        {
+          "id": "dev-08-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "Can I pay cash on delivery?"
+        },
+        {
+          "id": "dev-08-2",
+          "actor": "human",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "Yes, cash on delivery is available."
+        }
+      ]
+    },
+    {
+      "id": "dev-09",
+      "channel": "messenger",
+      "language": "mixed",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-09-1",
+      "messages": [
+        {
+          "id": "dev-09-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "في size 40 وهل فيه delivery لبكرة؟"
+        },
+        {
+          "id": "dev-09-2",
+          "actor": "human",
+          "at": "2026-12-07T08:42:00+00:00",
+          "text": "مقاس ٤٠ موجود."
+        }
+      ]
+    },
+    {
+      "id": "dev-10",
+      "channel": "instagram",
+      "language": "ar-EG",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-10-1",
+      "messages": [
+        {
+          "id": "dev-10-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "العرض لسه شغال؟"
+        },
+        {
+          "id": "dev-10-2",
+          "actor": "bot",
+          "at": "2026-12-07T08:30:20+00:00",
+          "text": "استلمنا رسالتك."
+        }
+      ]
+    },
+    {
+      "id": "dev-11",
+      "channel": "whatsapp",
+      "language": "ar-SA",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-11-1",
+      "messages": [
+        {
+          "id": "dev-11-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:50:00+00:00",
+          "text": "متى يوصل الطلب للرياض؟"
+        }
+      ]
+    },
+    {
+      "id": "dev-12",
+      "channel": "messenger",
+      "language": "ar-AE",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-12-1",
+      "messages": [
+        {
+          "id": "dev-12-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "فيه استلام من المحل؟"
+        }
+      ]
+    },
+    {
+      "id": "dev-13",
+      "channel": "instagram",
+      "language": "franco-EG",
+      "topic": "general",
+      "openingCoverage": "partial",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-13-1",
+      "messages": [
+        {
+          "id": "dev-13-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "el delivery 3ala el maadi kam?"
+        }
+      ]
+    },
+    {
+      "id": "dev-14",
+      "channel": "whatsapp",
+      "language": "en",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "partial",
+      "openingMessageId": "dev-14-1",
+      "messages": [
+        {
+          "id": "dev-14-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "Is the refund processed?"
+        }
+      ]
+    },
+    {
+      "id": "dev-15",
+      "channel": "messenger",
+      "language": "mixed",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-15-1",
+      "messages": [
+        {
+          "id": "dev-15-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "ممكن update على الشحنة؟"
+        },
+        {
+          "id": "dev-15-2",
+          "actor": "unknown_business",
+          "at": "2026-12-07T08:30:30+00:00",
+          "text": "هنراجع الطلب."
+        },
+        {
+          "id": "dev-15-3",
+          "actor": "human",
+          "at": "2026-12-07T08:34:00+00:00",
+          "text": "هنتابع الشحنة."
+        }
+      ]
+    },
+    {
+      "id": "dev-16",
+      "channel": "instagram",
+      "language": "ar-KW",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-16-1",
+      "messages": [
+        {
+          "id": "dev-16-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "أبي لون ثاني، شنو الموجود؟"
+        },
+        {
+          "id": "dev-16-2",
+          "actor": "human",
+          "at": "2026-12-07T08:32:00+00:00",
+          "text": "متوفر أسود وأبيض."
+        },
+        {
+          "id": "dev-16-3",
+          "actor": "unknown_business",
+          "at": "2026-12-07T08:33:00+00:00",
+          "text": "تم."
+        }
+      ]
+    },
+    {
+      "id": "dev-17",
+      "channel": "whatsapp",
+      "language": "ar-EG",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-17-1",
+      "messages": [
+        {
+          "id": "dev-17-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "التوصيل لإسكندرية بكام؟"
+        },
+        {
+          "id": "dev-17-2",
+          "actor": "customer",
+          "at": "2026-12-07T08:40:00+00:00",
+          "text": "ممكن الرد؟"
+        },
+        {
+          "id": "dev-17-3",
+          "actor": "human",
+          "at": "2026-12-07T08:46:00+00:00",
+          "text": "هنأكد التكلفة حسب المنطقة."
+        }
+      ]
+    },
+    {
+      "id": "dev-18",
+      "channel": "messenger",
+      "language": "ar-SA",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-18-1",
+      "messages": [
+        {
+          "id": "dev-18-2",
+          "actor": "human",
+          "at": "2026-12-07T08:36:00+00:00",
+          "text": "الضمان يعتمد على المنتج. وش اسم الموديل؟"
+        },
+        {
+          "id": "dev-18-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "هل فيه ضمان؟"
+        }
+      ]
+    },
+    {
+      "id": "dev-19",
+      "channel": "instagram",
+      "language": "ar-AE",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-19-1",
+      "messages": [
+        {
+          "id": "dev-19-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "تبيعون القطعتين مع بعض؟"
+        },
+        {
+          "id": "dev-19-2",
+          "actor": "unknown_business",
+          "at": "2026-12-07T08:30:30+00:00",
+          "text": "هنراجع الطلب."
+        }
+      ]
+    },
+    {
+      "id": "dev-20",
+      "channel": "whatsapp",
+      "language": "franco-EG",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-20-1",
+      "messages": [
+        {
+          "id": "dev-20-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "momken a8ayar el size?"
+        },
+        {
+          "id": "dev-20-2",
+          "actor": "human",
+          "at": "2026-12-07T08:37:00+00:00",
+          "text": "ابعتلنا رقم الطلب عشان نساعدك."
+        }
+      ]
+    },
+    {
+      "id": "dev-21",
+      "channel": "messenger",
+      "language": "en",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-21-1",
+      "messages": [
+        {
+          "id": "dev-21-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "Does the price include shipping?"
+        },
+        {
+          "id": "dev-21-2",
+          "actor": "human",
+          "at": "2026-12-07T08:50:00+00:00",
+          "text": "Shipping is calculated separately."
+        }
+      ]
+    },
+    {
+      "id": "dev-22",
+      "channel": "instagram",
+      "language": "mixed",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-22-1",
+      "messages": [
+        {
+          "id": "dev-22-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "ممكن الـ caramel مع gift wrap؟"
+        },
+        {
+          "id": "dev-22-2",
+          "actor": "human",
+          "at": "2026-12-07T08:38:00+00:00",
+          "text": "التغليف متوفر. أرسلي اسم المنتج لتأكيد توفره."
+        }
+      ]
+    },
+    {
+      "id": "dev-23",
+      "channel": "whatsapp",
+      "language": "ar-KW",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-23-1",
+      "messages": [
+        {
+          "id": "dev-23-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "زين، وين أرسل رقم الطلب؟"
+        },
+        {
+          "id": "dev-23-2",
+          "actor": "human",
+          "at": "2026-12-07T08:33:00+00:00",
+          "text": "دزه هني بالمحادثة."
+        }
+      ]
+    },
+    {
+      "id": "dev-24",
+      "channel": "messenger",
+      "language": "ar-EG",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-24-1",
+      "messages": [
+        {
+          "id": "dev-24-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "ممكن ألغي الطلب قبل ما يتشحن؟"
+        },
+        {
+          "id": "dev-24-2",
+          "actor": "bot",
+          "at": "2026-12-07T08:31:00+00:00",
+          "text": "استلمنا رسالتك."
+        },
+        {
+          "id": "dev-24-3",
+          "actor": "human",
+          "at": "2026-12-07T08:44:00+00:00",
+          "text": "ممكن تبعت رقم الطلب؟"
+        }
+      ]
+    },
+    {
+      "id": "dev-25",
+      "channel": "instagram",
+      "language": "ar-SA",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-25-1",
+      "messages": [
+        {
+          "id": "dev-25-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "وصلني لون غير اللي طلبته."
+        },
+        {
+          "id": "dev-25-2",
+          "actor": "human",
+          "at": "2026-12-07T08:34:00+00:00",
+          "text": "أرسل رقم الطلب عشان نراجع الشحنة."
+        }
+      ]
+    },
+    {
+      "id": "dev-26",
+      "channel": "whatsapp",
+      "language": "ar-AE",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-26-1",
+      "messages": [
+        {
+          "id": "dev-26-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "عندكم توصيل للعين؟"
+        },
+        {
+          "id": "dev-26-2",
+          "actor": "human",
+          "at": "2026-12-07T08:46:00+00:00",
+          "text": "نعم، نوصل للعين."
+        }
+      ]
+    },
+    {
+      "id": "dev-27",
+      "channel": "messenger",
+      "language": "franco-EG",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-27-1",
+      "messages": [
+        {
+          "id": "dev-27-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:45:00+00:00",
+          "text": "fe stock wala khalaset?"
+        },
+        {
+          "id": "dev-27-2",
+          "actor": "bot",
+          "at": "2026-12-07T08:45:20+00:00",
+          "text": "استلمنا رسالتك."
+        }
+      ]
+    },
+    {
+      "id": "dev-28",
+      "channel": "instagram",
+      "language": "en",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-28-1",
+      "messages": [
+        {
+          "id": "dev-28-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "Can I collect this today?"
+        },
+        {
+          "id": "dev-28-2",
+          "actor": "human",
+          "at": "2026-12-07T08:41:00+00:00",
+          "text": "Yes, collection is available this afternoon."
+        }
+      ]
+    },
+    {
+      "id": "dev-29",
+      "channel": "whatsapp",
+      "language": "mixed",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-29-1",
+      "messages": [
+        {
+          "id": "dev-29-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "الـ order اتأكد؟"
+        },
+        {
+          "id": "dev-29-2",
+          "actor": "human",
+          "at": "2026-12-07T08:39:00+00:00",
+          "text": "رقم الطلب لو سمحت عشان نراجع التأكيد."
+        }
+      ]
+    },
+    {
+      "id": "dev-30",
+      "channel": "messenger",
+      "language": "ar-KW",
+      "topic": "general",
+      "openingCoverage": "complete",
+      "outboundCoverage": "complete",
+      "openingMessageId": "dev-30-1",
+      "messages": [
+        {
+          "id": "dev-30-1",
+          "actor": "customer",
+          "at": "2026-12-07T08:30:00+00:00",
+          "text": "يعطيكم العافية، تقدرون توصلونه اليوم؟"
+        },
+        {
+          "id": "dev-30-2",
+          "actor": "human",
+          "at": "2026-12-07T08:47:00+00:00",
+          "text": "نقدر نأكد بعد ما نراجع وقت التوصيل."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+phase-zero.local.sqlite3*
+__pycache__/
+phase-one-workspace-two.local.sqlite3*
+eval/holdout/cases.json
+eval/holdout/reviewer-*.csv
+eval/holdout/gold*.json
